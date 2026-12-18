@@ -1,7 +1,7 @@
 # AWS Secrets Manager and AWS Systems Manager Parameter Store
 
 ## INTRODUCTION
-AWS Secrets Manager protects sensitive credentials, such as database passwords, API keys, OAuth tokens, and SSH keys—with encryption, IAM access control, and built-in automatic rotation so secrets never end up in source code, GitHub repositories, or config files. AWS Systems Manager Parameter Store centralizes runtime configuration values (such as hostnames, ports, environment names, feature flags, and API endpoints) and can also store KMS-encrypted parameters.
+AWS Secrets Manager protects sensitive credentials, such as database passwords, API keys, OAuth tokens, and SSH keys, with encryption, IAM access control, and built-in automatic rotation so secrets never end up in source code, GitHub repositories, or config files. AWS Systems Manager Parameter Store centralizes runtime configuration values (such as hostnames, ports, environment names, feature flags, and API endpoints) and can also store KMS-encrypted parameters.
 
 ## KEY TAKEWAYS AND COMPARISON POINTS COVERED IN THIS MODULE INCLUDE:
 
